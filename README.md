@@ -1,51 +1,106 @@
-# Hello, world! 🌍
-#### I'm  *Hossein Payami*  and it's a great pleasure to meet you.
+<h1 align="center">Hossein Payami</h1>
 
-<br/>
+<p align="center">
+  <b>PhD Candidate — Software Engineering / Computer Engineering</b><br/>
+  Islamic Azad University, Tehran · Expected defense: 2027
+</p>
 
-## iOS Development 📱
-- <img width=15 src="https://user-images.githubusercontent.com/59176579/155759319-69ca0edf-36dd-4d9d-b7a8-1074b2112e29.png"/> Swift 5+, SwiftUI & iOS 16+ Frameworks
-- <img width=15 src="https://user-images.githubusercontent.com/59176579/158831428-918705d6-4bc3-4456-9e54-8cce2da587d7.png"/> UIKit, SwiftUI, SpriteKit, SceneKit, ARKit & more
-- <img width=15 src="https://user-images.githubusercontent.com/59176579/155759739-c594c55b-6f04-4feb-9278-bc82258ff89e.png"/> Unit, UI, Snapshot & Integration tests (XCTest...)
-- <img width=15 src="https://user-images.githubusercontent.com/59176579/155759812-84a076dd-06c4-4bde-b441-d8e16e8640bc.png"/> MVC, MVVM, VIPER, VIP , Onion & Clean Architecture
-- <img width=15 src="https://user-images.githubusercontent.com/59176579/155759817-9402e32f-adab-452b-a533-c35b18839202.png"/> C.I, C.D, Git flow, Kanbam & Scrum
-- <img width=15 src="https://user-images.githubusercontent.com/59176579/155760079-81550bf2-5aca-4d37-a0c2-6fa7f18f2444.png"/> Clean Code, SOLID and other principles
-- <img width=15 src="https://user-images.githubusercontent.com/59176579/155759945-93cb9157-e2a3-4227-8b39-8dc387effe56.png"/> iOS Design Patterns
+<p align="center">
+  <i>Graph representation learning for software and network security —<br/>
+  malware, botnet C2, and metamorphic-code detection.</i>
+</p>
 
-<br/>
-
-## About me 👨‍💻
- 
-<br>As a senior iOS developer with 7 years of experience,<br>I possess a deep understanding of the Swift and SwiftUI.<br>My expertise includes developing complex mobile applications, <br>creating robust and scalable architectures, and <br>implementing elegant and intuitive user interfaces. <br>Throughout my career, I have consistently demonstrated <br>my ability to work collaboratively with cross-functional teams to <br>deliver high-quality software products <br>that exceed customer expectations.<br><br>🔭 I’m currently working on swift(UIKit, SwiftUI)<br>👯 I’m looking to collaborate on <br>🤝 I’m looking for help with<br>🌱 I’m currently learning swift , Python , Deep Learning<br>💬 Ask me about swift<br> <br>
-
-
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/#2646) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/hosseinpayami) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/dr__payami) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/phd-hossein-payami) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@hosseinpayami) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/hosseinpayami@gmail.com) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/hosseinpayami@gmail.com) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/user3548216) [![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/hosseinpayami) [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/hosseinpayami) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@hosseinpayami380) 
-
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)  ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23000000.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![IOS](https://img.shields.io/badge/IOS-%2320232a.svg?style=for-the-badge&logo=apple&logoColor=white) ![RxJS](https://img.shields.io/badge/rxjs-%23B7178C.svg?style=for-the-badge&logo=reactivex&logoColor=white) ![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white)![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Sever-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)  	![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=Adobe%20XD&logoColor=#FF61F6) ![Sketch](https://img.shields.io/badge/Sketch-FFB387?style=for-the-badge&logo=sketch&logoColor=black) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)  
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=hpayami&theme=gruvbox&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=hpayami&theme=gruvbox&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=hpayami&theme=gruvbox&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=hpayami&theme=darkhub&no-frame=false&no-bg=true&margin-w=4)
-
-## 🐦 Latest Tweet
-[![](https://gtce.itsvg.in/api?username=hosseinpayami)](https://github.com/VishwaGauravIn/github-twitter-card-embed)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=hpayami&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<p align="center">
+  <a href="mailto:hossein.payami@iau.ac.ir">Email</a> ·
+  <a href="https://scholar.google.com/citations?user=TODO">Google Scholar</a> ·
+  <a href="https://orcid.org/TODO">ORCID</a> ·
+  <a href="https://www.linkedin.com/in/phd-hossein-payami">LinkedIn</a> ·
+  <a href="./cv/Hossein_Payami_CV.pdf">CV (PDF)</a>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=hpayami&icon=0&color=0)](https://visitcount.itsvg.in)
 
-  ## 💰 You can help me by Donating
-  [![Patreon](https://img.shields.io/badge/Patreon-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://patreon.com/patreon.com/user?u=77981106) 
+## Research Statement
 
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+I study **how structural representations of programs and network behaviour can be learned to detect adversarial software** that defeats signature- and feature-based defenses. My work sits between graph machine learning and applied systems security: I build models on graph-native representations (call graphs, communication/flow graphs, semantic control-flow abstractions) and evaluate them under the conditions that actually break deployed detectors — topology shift, concept drift, and metamorphic transformation.
+
+Three questions drive my current agenda:
+
+1. **Representation.** When does graph topology carry detection signal that flow- or content-level features do not, and when is fusion of the two strictly better than either?
+2. **Generalization.** Do detectors trained on one botnet topology or malware family transfer to unseen ones, or are reported gains an artifact of dataset-specific structure?
+3. **Accountability.** Can a detector's decision be reduced to a small, human-auditable set of flows or code regions that an analyst can act on?
+
+I hold an **integrity-first policy on empirical work**: no reported number exists in my manuscripts or repositories that is not reproducible from the released code and public data.
+
+---
+
+## Current Research Threads
+
+### 1 · Topology–Flow Fusion for Decentralized (P2P) Botnet C2 Detection
+Graph neural network over communication graphs that fuses network **topology** with **flow-level edge features**, extending topology-only baselines. Contributions: (a) an ablation isolating topology / features / fusion, (b) a **cross-topology generalization matrix** quantifying transfer across botnet structures, (c) GNNExplainer-based flow-level forensics that reduces a graph-level verdict to a ranked evidence set.
+`Datasets: Zhou et al. botnet graphs, CTU-13, IoT botnet corpora` · **Status:** manuscript in preparation (Springer venue)
+
+### 2 · Throughput-Oriented DGA Detection with CNN + Gradient Boosting
+Hybrid convolutional encoder with gradient-boosted classification for algorithmically generated domains. The headline result is **inference throughput** (~2.8× over a CNN-SVM baseline at statistically indistinguishable accuracy), positioning the model for line-rate deployment rather than leaderboard accuracy. Includes 5-fold cross-validation, significance testing, per-family breakdown, and a 45-cell encoding ablation — the ablation refuted my own initial hypothesis, and the paper reports it.
+**Status:** under revision
+
+### 3 · Semantic-Aware Detection of Metamorphic Malware across Edge–Fog–Cloud
+Semantic abstraction of control flow that is invariant to metamorphic rewriting, deployed as a three-tier edge–fog–cloud detection pipeline where tier placement is driven by latency and privacy constraints rather than accuracy alone.
+**Status:** implementation complete, manuscript drafting
+
+<!-- Add each paper below once a DOI/preprint exists. Do not list venues before acceptance. -->
+
+---
+
+## Postdoctoral Interests
+
+I am seeking a **postdoctoral position (from 2027)** in one of:
+
+- Graph learning for security — program analysis, binary similarity, provenance graphs
+- Robustness of learned detectors — adversarial evasion, concept drift, distribution shift
+- Explainable and auditable ML for security operations
+- Empirical software engineering for security-critical systems
+
+I am equally interested in groups where the research must survive contact with production systems — I have spent 18 years shipping and operating software, and I can build the infrastructure a lab's experiments run on.
+
+---
+
+## Research Software
+
+Reproducibility artifacts accompanying the work above. Each repository ships environment pinning, a single-command experiment runner, and the exact scripts that produce the tables in the corresponding manuscript.
+
+| Repository | What it is | Stack |
+|---|---|---|
+| `p2p-botnet-gnn` | Graph construction (CTU-13, Zhou), fused GNN with topology/feature/fusion ablation switch, cross-topology evaluation matrix, GNNExplainer forensics | PyTorch, PyTorch Geometric |
+| `dga-detection-bench` | CNN + gradient boosting pipeline, encoding ablation, k-fold CV, significance tests, throughput benchmarking harness | PyTorch, XGBoost, scikit-learn |
+| `metamorphic-semantic-detect` | Semantic CFG abstraction and tiered edge–fog–cloud inference pipeline | Python, angr/LLVM tooling |
+
+<!-- Rename to your real repo slugs and pin these three at the top of the profile. -->
+
+---
+
+## Engineering Background
+
+Eighteen years building and operating production software — relevant here because it is why my research runs end-to-end rather than in a notebook.
+
+- **Senior Full-Stack Engineer**, Iranian Offshore Engineering & Construction Co. (IOEC), Tehran — financial, administrative, and organizational platforms in operational use across the enterprise.
+- Prior remote engagements with teams in the **US, UK, Canada, and Turkey**.
+- Systems designed and delivered: an RTL-first enterprise communication platform, an AI document-intelligence layer for EPC specification/datasheet compliance, a national-scale emergency dispatch design, and an agentic penetration-testing runtime with a human-approval gate.
+
+**Technical foundation:** Python (PyTorch, PyTorch Geometric, scikit-learn) · TypeScript / Angular / Node.js · C# / .NET · Swift · PostgreSQL, SQL Server, MongoDB · Docker, CI/CD · distributed system design, API design, threat modeling.
+
+---
+
+## Teaching & Service
+
+<!-- Fill in only what is true; delete lines that are not. Postdoc committees read this section carefully. -->
+- **Teaching:** TODO — courses, labs, or workshops taught; number of terms.
+- **Supervision:** TODO — MSc/BSc theses co-supervised.
+- **Peer review:** TODO — journals/conferences reviewed for.
+- **Talks:** TODO — invited talks or seminars.
+
+---
+
+## Contact
+
+**hossein.payami@iau.ac.ir** — open to collaboration on graph learning for security, and to postdoc conversations for 2027 starts.
