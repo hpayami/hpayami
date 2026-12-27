@@ -12,10 +12,7 @@
 
 <p align="center">
   <a href="mailto:hossein.payami@iau.ac.ir">Email</a> ·
-  <a href="https://scholar.google.com/citations?user=TODO">Google Scholar</a> ·
-  <a href="https://orcid.org/TODO">ORCID</a> ·
-  <a href="https://www.linkedin.com/in/phd-hossein-payami">LinkedIn</a> ·
-  <a href="./cv/Hossein_Payami_CV.pdf">CV (PDF)</a>
+  <a href="https://www.linkedin.com/in/phd-hossein-payami">LinkedIn</a>
 </p>
 
 ---
@@ -88,16 +85,6 @@ Eighteen years building and operating production software — relevant here beca
 - Systems designed and delivered: an RTL-first enterprise communication platform, an AI document-intelligence layer for EPC specification/datasheet compliance, a national-scale emergency dispatch design, and an agentic penetration-testing runtime with a human-approval gate.
 
 **Technical foundation:** Python (PyTorch, PyTorch Geometric, scikit-learn) · TypeScript / Angular / Node.js · C# / .NET · Swift · PostgreSQL, SQL Server, MongoDB · Docker, CI/CD · distributed system design, API design, threat modeling.
-
----
-
-## Teaching & Service
-
-<!-- Fill in only what is true; delete lines that are not. Postdoc committees read this section carefully. -->
-- **Teaching:** TODO — courses, labs, or workshops taught; number of terms.
-- **Supervision:** TODO — MSc/BSc theses co-supervised.
-- **Peer review:** TODO — journals/conferences reviewed for.
-- **Talks:** TODO — invited talks or seminars.
 
 ---
 
